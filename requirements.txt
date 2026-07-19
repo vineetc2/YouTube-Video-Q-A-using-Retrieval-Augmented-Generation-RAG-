@@ -1,0 +1,30 @@
+# LangChain
+langchain
+langchain-core
+langchain-huggingface
+langchain-groq
+langchain-community
+langchain-text-splitters
+
+# LLM SDKs
+huggingface-hub
+transformers
+groq
+
+# Utilities
+python-dotenv
+pydantic
+faiss-cpu
+sentence-transformers
+tiktoken
+youtube-transcript-api
+
+# ML
+numpy
+scikit-learn
+ipykernel
+
+# PyTorch
+torch
+torchvision
+torchaudio
